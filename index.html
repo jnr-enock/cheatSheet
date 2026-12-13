@@ -6,26 +6,42 @@
         <title>Junior's web</title>
     </head>
     <body>
-        <h1>Welcome to Junior's Web</h1>
-        <p>This is a simple webpage created by Junior.</p>
-        <a href="https://google.com">Google</a>
-        <a href="https://youtube.com" target="_blank">YouTube</a>
-        <a href="mailto:edjnr43@gmail.com">Email Me</a>
-        <a href="#post">Post</a>
-        <h2 id="post">Post</h2><br><br>
-        <img src="images/kingkong.jpeg" alt="Burna Boy" width="800" height="600"><br>
-        <img src="images/bigWiz.jpeg" alt="Wizkid" width="800" height="600"><br>
-        <ul>
-            <li>Open VS code</li>
-            <li>Create a new file</li>
-            <li>Save the file</li>
-        </ul>
-        <h1>My Favorite Websites</h1>
-        <ol>
-            <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
-            <li><a href="https://youtube.com" target="_blank">YouTube</a></li>
-            <li><a href="https://x.com" target="_blank">X</a></li>
-        </ol>
+        <header>
+            <img src="images/Junior's Web logo.jpg" alt="Web Logo" width="200" height="100"><br>
+            <h1>Contents</h1>
+            <nav>
+                <a href="#applied electricity">Applied Electricity</a>
+                <a href="#basic mechanics">Basic Mechanics</a>
+                <a href="#algebra">Algebra</a>
+            </nav>
+        </header>
+        <section>
+            <h1>Welcome to Junior's Web</h1>
+            <p>This is a simple webpage created by Junior.</p>
+            <a href="https://google.com">Google</a>
+            <a href="https://youtube.com" target="_blank">YouTube</a>
+            <a href="mailto:edjnr43@gmail.com">Email Me</a>
+            <a href="#post">Post</a>
+        </section>
+        <section>
+            <h2 id="post">Post</h2><br><br>
+            <img src="images/kingkong.jpeg" alt="Burna Boy" width="800" height="600"><br>
+            <img src="images/bigWiz.jpeg" alt="Wizkid" width="800" height="600"><br>
+            <ul>
+                <li>Open VS code</li>
+                <li>Create a new file</li>
+                <li>Save the file</li>
+            </ul>
+        </section>
+        <section>
+            <h1>My Favorite Websites</h1>
+            <ol>
+                <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+                <li><a href="https://youtube.com" target="_blank">YouTube</a></li>
+                <li><a href="https://x.com" target="_blank">X</a></li>
+            </ol>
+        </section>
+        <section>       
         <table>
             <caption><h2><strong>My Details</strong></h2></caption>
             <thead>
@@ -41,6 +57,51 @@
                 </tr>
             </tbody>
         </table>
+        </section>
+        <section id="applied electricity">
+            <h2>Applied Electricity</h2>
+            <p>Applied electricity is the practical application of electrical principles and concepts to real-world situations. It involves the use of electrical energy to power devices, systems, and technologies that are essential in our daily lives.</p>
+        </section>
+        <section id="basic mechanics">
+            <h2>Basic Mechanics</h2>
+            <p>Basic mechanics is the branch of physics that deals with the study of motion, forces, and energy. It provides a foundation for understanding how objects move and interact in the physical world.</p>
+        </section>
+        <section id="algebra">
+            <h2>Algebra</h2>
+            <p>Algebra is a branch of mathematics that deals with symbols and the rules for manipulating those symbols. It is a unifying thread of almost all of mathematics and includes everything from solving simple equations to studying abstractions such as groups, rings, and fields.</p>
+        </section>
+         section>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your student email" required><br><br>
+            <label for="level">Level:</label>
+            <select id="level" name="level">
+                <option value="100">100 Level</option>
+                <option value="200">200 Level</option>
+                <option value="300">300 Level</option>
+                <option value="400">400 Level</option>
+            </select><br><br>
+            <fieldset>
+                <legend>Gender:</legend>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label><br>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label><br>
+            </fieldset>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your message here"></textarea><br><br>
+            <input type="submit" value="Submit">
+        </form>
+        </section>
+        <article>
+            <h2>About Me</h2>
+            <p>My name is Duodu Junior Enock, a 17-year-old student passionate about web development and programming. I enjoy creating websites and learning new technologies to enhance my skills.</p> 
+        </article>
+        <footer>
+            <p>&copy; 2026 Junior's Web. All rights reserved.</p>
+        </footer>
     </body>
     <br><br><br>
 </html>
