@@ -9,16 +9,22 @@
         <link href="https://fonts.googleapis.com/css2?family=Nimbus:wght@400;700&display=swap" rel="stylesheet">
     </head>
     <body>
+        <div class="container">
         <header>
             <img src="images/Junior's Web logo.jpg" alt="Web Logo" width="200" height="100"><br>
             <h1>Contents</h1>
-            <nav>
-                <a href="#applied electricity">Applied Electricity</a>
-                <a href="#basic mechanics">Basic Mechanics</a>
-                <a href="#algebra">Algebra</a>
+            <button class="nav-toggle" type="button" aria-controls="nav" aria-expanded="false">
+                Menu
+            </button>
+            <nav id="nav">
+                <ul class="nav-links">
+                <li><a href="#applied electricity">Applied Electricity</a></li>
+                <li><a href="#basic mechanics">Basic Mechanics</a></li>
+                <li><a href="#algebra">Algebra</a></li>
+                </ul>
             </nav>
         </header>
-        <section>
+        <section div id="box">
             <h1>Welcome to Junior's Web</h1>
             <p>This is a simple webpage created by Junior.</p>
             <a id="Google" href="https://google.com">Google</a>
@@ -26,7 +32,7 @@
             <a id="Email" href="mailto:edjnr43@gmail.com">Email Me</a>
             <a id="Post" href="#post">Post</a>
         </section>
-        <section>
+        <section div id="box">
             <h2 id="post">Post</h2><br><br>
             <img src="images/kingkong.jpeg" alt="Burna Boy" width="800" height="600"><br>
             <img src="images/bigWiz.jpeg" alt="Wizkid" width="800" height="600"><br>
@@ -44,7 +50,7 @@
                 <li><a id="X" href="https://x.com" target="_blank">X</a></li>
             </ol>
         </section>
-        <section>       
+        <section div id="box">
         <table>
             <caption><h2><strong>My Details</strong></h2></caption>
             <thead>
@@ -61,20 +67,24 @@
             </tbody>
         </table>
         </section>
-        <section id="applied electricity">
+        <section div id="box" id="applied electricity">
             <h2>Applied Electricity</h2>
             <p>Applied electricity is the practical application of electrical principles and concepts to real-world situations. It involves the use of electrical energy to power devices, systems, and technologies that are essential in our daily lives.</p>
         </section>
-        <section id="basic mechanics">
+        <section div id="box" id="basic mechanics">
             <h2>Basic Mechanics</h2>
             <p>Basic mechanics is the branch of physics that deals with the study of motion, forces, and energy. It provides a foundation for understanding how objects move and interact in the physical world.</p>
         </section>
-        <section id="algebra">
+        <section div id="box" id="algebra">
             <h2>Algebra</h2>
             <p>Algebra is a branch of mathematics that deals with symbols and the rules for manipulating those symbols. It is a unifying thread of almost all of mathematics and includes everything from solving simple equations to studying abstractions such as groups, rings, and fields.</p>
         </section>
-         <section>
-        <form>
+        <div class="layout">
+  <main>Main content</main>
+  <aside>Sidebar</aside>
+        </div>
+        <section div id="box">
+        <form id="contact-form" novalidate>
             <label for="name">Name:</label>
             <input type="text" id="name" name="name" required><br><br>
             <label for="email">Email:</label>
@@ -96,15 +106,24 @@
             <label for="message">Message:</label><br>
             <textarea id="message" name="message" rows="4" cols="50" placeholder="Enter your message here"></textarea><br><br>
             <input type="submit" value="Submit">
+            <p id="form-status" role="status" aria-live="polite"></p>
         </form>
         </section>
         <article>
             <h2>About Me</h2>
             <p class="highlight">My name is Duodu Junior Enock, a 17-year-old student passionate about web development and programming. I enjoy creating websites and learning new technologies to enhance my skills.</p> 
         </article>
+    </div>
+    <section class="pods">
+  <article class="pod">English</article>
+  <article class="pod">Mathematics</article>
+  <article class="pod">Physics</article>
+  <article class="pod">Chemistry</article>
+  <article class="pod">Biology</article>
+  <article class="pod">Geology</article>
+</section>
         <footer>
             <p><small>&copy; 2026 Junior's Web. All rights reserved.</small></p>
         </footer>
-    </body>
     <br><br><br>
 </html>

@@ -1,4 +1,12 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;   /* browsers add 8px by default */
+}
 body{
+    background-color: #a09c9cf0;
     font-family: 'Nimbus', Calibri, sans-serif;
     color: #333;
     line-height: 1.6;
@@ -41,4 +49,114 @@ h3 {
     background-color: #f0f0f0f0;
     padding: 10px;
     border-left: 5px solid #007BFF;
+}
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+#box {
+    background-color: #f7f5f5;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 880px;
+}
+#nav {
+  display: flex;
+  justify-content: space-between; /* main axis (horizontal) */
+  align-items: center;            /* cross axis (vertical) */
+  padding: 16px 24px;
+  background: #664242;
+}
+
+.links {
+  display: flex;
+  gap: 20px;          /* space between items */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a { color: white; text-decoration: none; }
+.logo { font-weight: 500; }
+
+.pods {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+  gap: 16px;
+}
+
+.pod {
+  background: #5958b5fa;
+  border-radius: 16px;
+  padding: 28px 16px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.layout {
+  display: grid;
+  gap: 16px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+main, aside {
+  padding: 40px 16px;
+  border-radius: 14px;
+  text-align: center;
+}
+main { background: #dfe9ff; }
+aside { background: #ffe8cc; }
+
+/* From 600px wide and up: two columns */
+@media (min-width: 600px) {
+  .layout {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.hint { color: #888; font-size: 14px; }
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-toggle {
+  display: none;
+  padding: 8px 12px;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  background: #664242;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+#form-status {
+  margin-bottom: 0;
+}
+
+@media (max-width: 599px) {
+  .nav-toggle {
+    display: inline-block;
+  }
+
+  #nav {
+    display: none;
+  }
+
+  #nav.is-open {
+    display: block;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 8px;
+  }
 }
